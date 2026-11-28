@@ -12,8 +12,8 @@
       "id": "ccir",
       "nome": "CCIR - Certificado de Cadastro de Imóvel Rural - exercício atual",
       "obrigatorio": true,
-      "onde_emitir": "INCRA - https://sncr.incra.gov.br/",
-      "base": "Seu texto"
+      "onde_emitir": "INCRA (emissão on-line) - https://sncr.serpro.gov.br/ccir/emissao",
+      "base": "Lei 4.947/1966, art. 22, § 1º (texto lido no planalto.gov.br em 28/11/2026)"
     },
     {
       "id": "itr_5anos",
