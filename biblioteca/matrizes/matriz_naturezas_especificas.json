@@ -315,6 +315,20 @@
    "nivel": "N1",
    "nivel_alternativo": "N2.5",
    "regra_de_nivel": "Cessão de contrato/posse → N1; cessão de direitos hereditários → N2.5 (CC 1.793)",
+   "tipos_de_cessao": [
+    {"id": "contrato_compra", "tipo": "Contrato de compra (gaveta): dono assina / não assina / faleceu / falta elo", "base_legal": "Lei 6.015/1973, art. 167, I, 9; CC art. 1.418", "caminho": "N1_escritura / N1_adjudicacao / N0", "conferido_em": "2026-11-29"},
+    {"id": "heranca", "tipo": "Direitos hereditários", "base_legal": "CC arts. 1.793 (escritura pública; § 2º bem singular ineficaz), 1.794 e 1.795 (preferência, 180 dias)", "caminho": "N2.5", "conferido_em": "2026-11-29"},
+    {"id": "loteamento_sem_registro", "tipo": "Lote de loteamento sem registro", "base_legal": "Lei 6.766/1979, art. 37", "caminho": "N3.5", "conferido_em": "2026-11-29"},
+    {"id": "financiado", "tipo": "Imóvel ainda financiado (alienação fiduciária)", "base_legal": "Lei 9.514/1997, art. 29 (anuência expressa do fiduciário); Lei 10.150/2000, art. 20 (SFH até 25/10/1996)", "caminho": "N1_escritura", "conferido_em": "2026-11-29"},
+    {"id": "loteamento_registrado", "tipo": "Lote de loteamento registrado", "base_legal": "Lei 6.766/1979, art. 31 (trespasse, sem anuência do loteador); Lei 6.015/1973, art. 167, I, 20", "caminho": "N1_escritura", "conferido_em": "2026-11-29"},
+    {"id": "planta", "tipo": "Imóvel na planta (incorporação)", "base_legal": "Lei 4.591/1964, art. 32, § 2º (redação da Lei 10.931/2004; revogação pela MP 1.085/2021 não convertida); Lei 6.015/1973, art. 167, I, 18", "caminho": "N1_escritura", "conferido_em": "2026-11-29"},
+    {"id": "superficie", "tipo": "Direito de superfície", "base_legal": "CC arts. 1.369, 1.372, 1.373; Lei 10.257/2001, arts. 21 (§ 4º) e 22", "caminho": "N1_escritura", "conferido_em": "2026-11-29"},
+    {"id": "imissao_posse", "tipo": "Imissão provisória na posse (desapropriação)", "base_legal": "DL 3.365/1941, art. 15, § 4º; Lei 6.015/1973, art. 167, I, 36", "caminho": "N1_escritura (posse, não propriedade)", "conferido_em": "2026-11-29"},
+    {"id": "multipropriedade", "tipo": "Fração de tempo (multipropriedade)", "base_legal": "CC arts. 1.358-I, III, e 1.358-L", "caminho": "N1_escritura", "conferido_em": "2026-11-29"},
+    {"id": "laje", "tipo": "Laje", "base_legal": "CC arts. 1.510-A, §§ 3º e 6º, e 1.510-D (preferência, 30 dias)", "caminho": "N1_escritura", "conferido_em": "2026-11-29"},
+    {"id": "usufruto", "tipo": "Exercício do usufruto", "base_legal": "CC art. 1.393 (só o exercício se cede)", "caminho": "sem caminho até a matrícula", "conferido_em": "2026-11-29"},
+    {"id": "concessao_legitimacao", "tipo": "CDRU, CUEM e legitimação de posse", "base_legal": "DL 271/1967, art. 7º, § 4º; MP 2.220/2001, art. 7º; Lei 13.465/2017, art. 25, § 1º", "caminho": "sem caminho até a matrícula", "conferido_em": "2026-11-29"}
+   ],
    "conteudo_kenny": {
     "categoria": "Instrumento preparatório",
     "descricao": "Transferência de posição contratual/possessória, não de propriedade plena. Requer conferência de toda a cadeia de cessões anteriores até a origem do título.",
